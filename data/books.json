@@ -1,5 +1,38 @@
 [
  {
+  "id": "seorang-pria-yang-melalui-duka-dengan-mencuci-piring",
+  "title": "Seorang Pria yang Melalui Duka dengan Mencuci Piring",
+  "cover": "Seorang Pria yang Melalui Duka dengan Mencuci Piring",
+  "author": "Andreas Kurniawan",
+  "year": 2023,
+  "pages": 191,
+  "genres": [
+   "Self-Improvement",
+   "Psychology",
+   "Grief",
+   "Mental Health",
+   "Healing",
+   "Personal Growth",
+   "Memoir",
+   "Inspirational"
+  ],
+  "genre": "Self-Improvement, Psychology, Grief, Mental Health, Healing, Personal Growth, Memoir, Inspirational",
+  "col": "blue",
+  "coverImg": "books/seorang-pria-yang-melalui-duka-dengan-mencuci-piring/cover.jpg",
+  "isNew": true,
+  "blurb": "",
+  "lang": "Indonesia",
+  "chapter": "Bab 1",
+  "pub": true,
+  "files": {
+   "azw3": "books/seorang-pria-yang-melalui-duka-dengan-mencuci-piring/seorang-pria-yang-melalui-duka---andreas-kurniawan.azw3",
+   "epub": "books/seorang-pria-yang-melalui-duka-dengan-mencuci-piring/seorang-pria-yang-melalui-duka---andreas-kurniawan.epub",
+   "pdf": "books/seorang-pria-yang-melalui-duka-dengan-mencuci-piring/seorang-pria-yang-melalui-duka---andreas-kurniawan.pdf"
+  },
+  "added": 1795947011947,
+  "buy": ""
+ },
+ {
   "id": "the-silver-chair",
   "title": "The Silver Chair",
   "cover": "The Silver Chair",
