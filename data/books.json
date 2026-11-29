@@ -1175,25 +1175,5 @@
    "epub": "books/tragedi-pedang-keadilan/tragedi-pedang-keadilan---keigo-higashino.epub",
    "pdf": "books/tragedi-pedang-keadilan/tragedi-pedang-keadilan---keigo-higashino.pdf"
   }
- },
- {
-  "id": "frankenstein",
-  "title": "Frankenstein",
-  "cover": "Frankenstein",
-  "author": "Mary Shelley",
-  "year": 1818,
-  "pages": 280,
-  "genre": "Horor",
-  "col": "brown",
-  "isNew": false,
-  "blurb": "Seorang ilmuwan muda menciptakan makhluk hidup dan harus menanggung akibatnya.",
-  "lang": "Inggris",
-  "chapter": "Surat 1",
-  "paras": [
-   "You will rejoice to hear that no disaster has accompanied the commencement of an enterprise which you have regarded with such evil forebodings. I arrived here yesterday, and my first task is to assure my dear sister of my welfare and increasing confidence in the success of my undertaking.",
-   "I am already far north of London, and as I walk in the streets of Petersburgh, I feel a cold northern breeze play upon my cheeks, which braces my nerves and fills me with delight."
-  ],
-  "pub": true,
-  "files": {}
  }
 ]
