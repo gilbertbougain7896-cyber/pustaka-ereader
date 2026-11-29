@@ -1518,25 +1518,5 @@
   ],
   "pub": true,
   "files": {}
- },
- {
-  "id": "hound",
-  "title": "The Hound of the Baskervilles",
-  "cover": "The Hound of the Baskervilles",
-  "author": "Arthur Conan Doyle",
-  "year": 1902,
-  "pages": 256,
-  "genre": "Misteri",
-  "col": "blue",
-  "isNew": false,
-  "blurb": "Holmes dan Watson menyelidiki kutukan anjing raksasa yang menghantui rawa Dartmoor.",
-  "lang": "Inggris",
-  "chapter": "Bab 1",
-  "paras": [
-   "Mr. Sherlock Holmes, who was usually very late in the mornings, save upon those not infrequent occasions when he was up all night, was seated at the breakfast table.",
-   "I stood upon the hearth-rug and picked up the stick which our visitor had left behind him the night before."
-  ],
-  "pub": true,
-  "files": {}
  }
 ]
