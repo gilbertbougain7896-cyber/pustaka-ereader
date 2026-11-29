@@ -1177,26 +1177,6 @@
   }
  },
  {
-  "id": "max-havelaar",
-  "title": "Max Havelaar",
-  "cover": "Max Havelaar",
-  "author": "Multatuli",
-  "year": 1860,
-  "pages": 320,
-  "genre": "Sastra klasik",
-  "col": "blue",
-  "isNew": false,
-  "blurb": "Novel Belanda yang membongkar penindasan sistem tanam paksa di Hindia Belanda lewat mata seorang asisten residen.",
-  "lang": "Belanda",
-  "chapter": "Bab 1",
-  "paras": [
-   "Ik ben makelaar in koffie, en woon op de Lauriergracht, No. 37.",
-   "Het is mijn gewoonte niet, romans te schrijven, of zulke dingen, en het heeft dan ook lang geduurd, voor ik er toe overging een paar riemen papier extra te bestellen."
-  ],
-  "pub": true,
-  "files": {}
- },
- {
   "id": "frankenstein",
   "title": "Frankenstein",
   "cover": "Frankenstein",
