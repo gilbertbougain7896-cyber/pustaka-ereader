@@ -1440,26 +1440,6 @@
   "files": {}
  },
  {
-  "id": "dorian-gray",
-  "title": "The Picture of Dorian Gray",
-  "cover": "Dorian Gray",
-  "author": "Oscar Wilde",
-  "year": 1890,
-  "pages": 254,
-  "genre": "Sastra klasik",
-  "col": "sage",
-  "isNew": false,
-  "blurb": "Seorang pemuda tampan menjaga kecantikannya, sementara lukisan dirinya yang menanggung dosanya.",
-  "lang": "Inggris",
-  "chapter": "Bab 1",
-  "paras": [
-   "The studio was filled with the rich odour of roses, and when the light summer wind stirred amidst the trees of the garden, there came through the open door the heavy scent of the lilac, or the more delicate perfume of the pink-flowering thorn.",
-   "In the centre of the room, clamped to an upright easel, stood the full-length portrait of a young man of extraordinary personal beauty."
-  ],
-  "pub": true,
-  "files": {}
- },
- {
   "id": "little-women",
   "title": "Little Women",
   "cover": "Little Women",
