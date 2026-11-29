@@ -1361,25 +1361,6 @@
   "files": {}
  },
  {
-  "id": "treasure-island",
-  "title": "Treasure Island",
-  "cover": "Treasure Island",
-  "author": "Robert Louis Stevenson",
-  "year": 1883,
-  "pages": 292,
-  "genre": "Petualangan",
-  "col": "blue",
-  "isNew": false,
-  "blurb": "Petualangan bajak laut, peta harta karun, dan Long John Silver yang tak bisa ditebak.",
-  "lang": "Inggris",
-  "chapter": "Bagian Satu",
-  "paras": [
-   "Squire Trelawney, Dr. Livesey, and the rest of these gentlemen having asked me to write down the whole particulars about Treasure Island, from the beginning to the end, keeping nothing back but the bearings of the island, and that only because there is still treasure not yet lifted, I take up my pen in the year of grace 17__ and go back to the time when my father kept the Admiral Benbow inn."
-  ],
-  "pub": true,
-  "files": {}
- },
- {
   "id": "time-machine",
   "title": "The Time Machine",
   "cover": "The Time Machine",
