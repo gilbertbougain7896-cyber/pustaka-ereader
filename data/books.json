@@ -1301,26 +1301,6 @@
   "files": {}
  },
  {
-  "id": "habis-gelap",
-  "title": "Habis Gelap Terbitlah Terang",
-  "cover": "Habis Gelap Terbitlah Terang",
-  "author": "R.A. Kartini",
-  "year": 1911,
-  "pages": 268,
-  "genre": "Sejarah",
-  "col": "terra",
-  "isNew": false,
-  "blurb": "Kumpulan surat R.A. Kartini tentang pendidikan, perempuan, dan cita-cita pembaruan.",
-  "lang": "Indonesia",
-  "chapter": "Pratinjau",
-  "paras": [
-   "Naskah pratinjau untuk buku ini belum ditambahkan di demo.",
-   "Di situs sebenarnya, pratinjau diambil dari halaman awal berkas EPUB yang diunggah."
-  ],
-  "pub": true,
-  "files": {}
- },
- {
   "id": "frankenstein",
   "title": "Frankenstein",
   "cover": "Frankenstein",
