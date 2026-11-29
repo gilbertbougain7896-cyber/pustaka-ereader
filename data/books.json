@@ -1177,27 +1177,6 @@
   }
  },
  {
-  "id": "meditations",
-  "title": "Meditations",
-  "cover": "Meditations",
-  "author": "Marcus Aurelius",
-  "year": null,
-  "pages": 254,
-  "genre": "Filsafat",
-  "col": "cream",
-  "isNew": true,
-  "blurb": "Catatan pribadi seorang kaisar Romawi tentang disiplin diri, kerendahan hati, dan ketenangan batin.",
-  "lang": "Inggris",
-  "chapter": "Buku Pertama",
-  "paras": [
-   "From my grandfather Verus I learned good morals and the government of my temper.",
-   "From the reputation and remembrance of my father, modesty and a manly character.",
-   "From my mother, piety and beneficence, and abstinence, not only from evil deeds, but even from evil thoughts; and further, simplicity in my way of living, far removed from the habits of the rich."
-  ],
-  "pub": true,
-  "files": {}
- },
- {
   "id": "pride-and-prejudice",
   "title": "Pride and Prejudice",
   "cover": "Pride and Prejudice",
