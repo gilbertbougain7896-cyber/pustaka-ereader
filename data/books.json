@@ -1438,26 +1438,5 @@
   ],
   "pub": true,
   "files": {}
- },
- {
-  "id": "little-women",
-  "title": "Little Women",
-  "cover": "Little Women",
-  "author": "Louisa May Alcott",
-  "year": 1868,
-  "pages": 449,
-  "genre": "Anak dan remaja",
-  "col": "honey",
-  "isNew": false,
-  "blurb": "Empat saudari March tumbuh dewasa di masa Perang Saudara Amerika.",
-  "lang": "Inggris",
-  "chapter": "Bab 1",
-  "paras": [
-   "“Christmas won’t be Christmas without any presents,” grumbled Jo, lying on the rug.",
-   "“It’s so dreadful to be poor!” sighed Meg, looking down at her old dress.",
-   "“I don’t think it’s fair for some girls to have plenty of pretty things, and other girls nothing at all,” added little Amy, with an injured sniff."
-  ],
-  "pub": true,
-  "files": {}
  }
 ]
