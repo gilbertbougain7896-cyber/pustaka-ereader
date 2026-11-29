@@ -1339,25 +1339,5 @@
   ],
   "pub": true,
   "files": {}
- },
- {
-  "id": "art-of-war",
-  "title": "The Art of War",
-  "cover": "The Art of War",
-  "author": "Sun Tzu",
-  "year": null,
-  "pages": 112,
-  "genre": "Filsafat",
-  "col": "honey",
-  "isNew": false,
-  "blurb": "Risalah strategi kuno yang ringkas, dibaca hingga kini untuk perang, bisnis, dan kehidupan.",
-  "lang": "Inggris",
-  "chapter": "Bab 1",
-  "paras": [
-   "Sun Tzu said: The art of war is of vital importance to the State. It is a matter of life and death, a road either to safety or to ruin. Hence it is a subject of inquiry which can on no account be neglected.",
-   "The art of war, then, is governed by five constant factors, to be taken into account in one’s deliberations, when seeking to determine the conditions obtaining in the field."
-  ],
-  "pub": true,
-  "files": {}
  }
 ]
