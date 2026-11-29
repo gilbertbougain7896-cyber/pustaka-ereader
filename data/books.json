@@ -1,5 +1,217 @@
 [
  {
+  "id": "the-silver-chair",
+  "title": "The Silver Chair",
+  "cover": "The Silver Chair",
+  "author": "C.S. Lewis",
+  "year": 2022,
+  "pages": 320,
+  "genres": [
+   "Fantasy",
+   "High Fantasy",
+   "Sastra klasik",
+   "Petualangan",
+   "Magic"
+  ],
+  "genre": "Fantasy, High Fantasy, Sastra klasik, Petualangan, Magic",
+  "col": "brown",
+  "coverImg": "books/the-silver-chair/cover.jpg",
+  "isNew": true,
+  "blurb": "",
+  "lang": "Indonesia",
+  "chapter": "Bab 1",
+  "pub": true,
+  "files": {
+   "azw3": "books/the-silver-chair/the-silver-chair---c.s.-lewis.azw3",
+   "epub": "books/the-silver-chair/the-silver-chair---c.s.-lewis.epub",
+   "pdf": "books/the-silver-chair/the-silver-chair---c.s.-lewis.pdf"
+  },
+  "added": 1795946777218,
+  "buy": ""
+ },
+ {
+  "id": "the-voyage-of-the-dawn-treader",
+  "title": "The Voyage of the Dawn Treader",
+  "cover": "The Voyage of the Dawn Treader",
+  "author": "C.S. Lewis",
+  "year": 2022,
+  "pages": 360,
+  "genres": [
+   "Fantasy",
+   "High Fantasy",
+   "Sastra klasik",
+   "Petualangan",
+   "Sea Voyage",
+   "Mythical Creatures"
+  ],
+  "genre": "Fantasy, High Fantasy, Sastra klasik, Petualangan, Sea Voyage, Mythical Creatures",
+  "col": "brown",
+  "coverImg": "books/the-voyage-of-the-dawn-treader/cover.jpg",
+  "isNew": true,
+  "blurb": "",
+  "lang": "Indonesia",
+  "chapter": "Bab 1",
+  "pub": true,
+  "files": {
+   "azw3": "books/the-voyage-of-the-dawn-treader/the-voyage-of-the-dawn-treader---c.s.-lewis.azw3",
+   "epub": "books/the-voyage-of-the-dawn-treader/the-voyage-of-the-dawn-treader---c.s.-lewis.epub",
+   "pdf": "books/the-voyage-of-the-dawn-treader/the-voyage-of-the-dawn-treader---c.s.-lewis.pdf"
+  },
+  "added": 1795946794439,
+  "buy": ""
+ },
+ {
+  "id": "prince-caspian",
+  "title": "Prince Caspian",
+  "cover": "Prince Caspian",
+  "author": "C.S. Lewis",
+  "year": 2022,
+  "pages": 280,
+  "genres": [
+   "Fantasy",
+   "High Fantasy",
+   "Sastra klasik",
+   "Petualangan",
+   "Magic"
+  ],
+  "genre": "Fantasy, High Fantasy, Sastra klasik, Petualangan, Magic",
+  "col": "brown",
+  "coverImg": "books/prince-caspian/cover.jpg",
+  "isNew": true,
+  "blurb": "",
+  "lang": "Indonesia",
+  "chapter": "Bab 1",
+  "pub": true,
+  "files": {
+   "azw3": "books/prince-caspian/prince-caspian---c.s.-lewis.azw3",
+   "epub": "books/prince-caspian/prince-caspian---c.s.-lewis.epub",
+   "pdf": "books/prince-caspian/prince-caspian---c.s.-lewis.pdf"
+  },
+  "added": 1795946804680,
+  "buy": ""
+ },
+ {
+  "id": "the-horse-and-his-boy",
+  "title": "The Horse and His Boy",
+  "cover": "The Horse and His Boy",
+  "author": "C.S. Lewis",
+  "year": 2026,
+  "pages": 312,
+  "genres": [
+   "Fantasy",
+   "High Fantasy",
+   "Sastra klasik",
+   "Petualangan",
+   "Talking Animals"
+  ],
+  "genre": "Fantasy, High Fantasy, Sastra klasik, Petualangan, Talking Animals",
+  "col": "brown",
+  "coverImg": "books/the-horse-and-his-boy/cover.jpg",
+  "isNew": true,
+  "blurb": "",
+  "lang": "Indonesia",
+  "chapter": "Bab 1",
+  "pub": true,
+  "files": {
+   "azw3": "books/the-horse-and-his-boy/the-horse-and-his-boy---c.s.-lewis.azw3",
+   "epub": "books/the-horse-and-his-boy/the-horse-and-his-boy---c.s.-lewis.epub",
+   "pdf": "books/the-horse-and-his-boy/the-horse-and-his-boy---c.s.-lewis.pdf"
+  },
+  "added": 1795946817615,
+  "buy": ""
+ },
+ {
+  "id": "the-last-battle",
+  "title": "The Last Battle",
+  "cover": "The Last Battle",
+  "author": "C.S. Lewis",
+  "year": 2022,
+  "pages": 288,
+  "genres": [
+   "Fantasy",
+   "High Fantasy",
+   "Sastra klasik",
+   "Petualangan",
+   "Good vs Evil",
+   "Christian Allegory"
+  ],
+  "genre": "Fantasy, High Fantasy, Sastra klasik, Petualangan, Good vs Evil, Christian Allegory",
+  "col": "brown",
+  "coverImg": "books/the-last-battle/cover.jpg",
+  "isNew": true,
+  "blurb": "",
+  "lang": "Indonesia",
+  "chapter": "Bab 1",
+  "pub": true,
+  "files": {
+   "azw3": "books/the-last-battle/the-last-battle---c.s.-lewis.azw3",
+   "epub": "books/the-last-battle/the-last-battle---c.s.-lewis.epub",
+   "pdf": "books/the-last-battle/the-last-battle---c.s.-lewis.pdf"
+  },
+  "added": 1795946827877,
+  "buy": ""
+ },
+ {
+  "id": "the-lion-the-witch-and-the-wardrobe",
+  "title": "The Lion, the Witch and the Wardrobe",
+  "cover": "The Lion, the Witch and the Wardrobe",
+  "author": "C.S. Lewis",
+  "year": 2022,
+  "pages": 232,
+  "genres": [
+   "Fantasy",
+   "High Fantasy",
+   "Sastra klasik",
+   "Petualangan",
+   "Magical World"
+  ],
+  "genre": "Fantasy, High Fantasy, Sastra klasik, Petualangan, Magical World",
+  "col": "brown",
+  "coverImg": "books/the-lion-the-witch-and-the-wardrobe/cover.jpg",
+  "isNew": true,
+  "blurb": "",
+  "lang": "Indonesia",
+  "chapter": "Bab 1",
+  "pub": true,
+  "files": {
+   "azw3": "books/the-lion-the-witch-and-the-wardrobe/the-lion-the-witch-and-the-war---c.s.-lewis.azw3",
+   "epub": "books/the-lion-the-witch-and-the-wardrobe/the-lion-the-witch-and-the-war---c.s.-lewis.epub",
+   "pdf": "books/the-lion-the-witch-and-the-wardrobe/the-lion-the-witch-and-the-war---c.s.-lewis.pdf"
+  },
+  "added": 1795946837081,
+  "buy": ""
+ },
+ {
+  "id": "the-magician-s-nephew",
+  "title": "The Magician's Nephew",
+  "cover": "The Magician's Nephew",
+  "author": "C.S. Lewis",
+  "year": 2022,
+  "pages": 263,
+  "genres": [
+   "Fantasy",
+   "High Fantasy",
+   "Sastra klasik",
+   "Petualangan",
+   "Magical World"
+  ],
+  "genre": "Fantasy, High Fantasy, Sastra klasik, Petualangan, Magical World",
+  "col": "brown",
+  "coverImg": "books/the-magician-s-nephew/cover.jpg",
+  "isNew": true,
+  "blurb": "",
+  "lang": "Indonesia",
+  "chapter": "Bab 1",
+  "pub": true,
+  "files": {
+   "azw3": "books/the-magician-s-nephew/the-magician-s-nephew---c.s.-lewis.azw3",
+   "epub": "books/the-magician-s-nephew/the-magician-s-nephew---c.s.-lewis.epub",
+   "pdf": "books/the-magician-s-nephew/the-magician-s-nephew---c.s.-lewis.pdf"
+  },
+  "added": 1795946862276,
+  "buy": ""
+ },
+ {
   "id": "seporsi-mie-ayam-sebelum-mati",
   "title": "Seporsi Mie Ayam Sebelum Mati",
   "cover": "Seporsi Mie Ayam Sebelum Mati",
