@@ -1,5 +1,39 @@
 [
  {
+  "id": "silence-hening",
+  "title": "Silence (Hening)",
+  "cover": "Silence (Hening)",
+  "author": "Shusaku Endo",
+  "year": 2017,
+  "pages": 304,
+  "genres": [
+   "Fiksi Jepang",
+   "Sejarah",
+   "Sastra klasik",
+   "Jepang Periode Edo",
+   "Kekristenan",
+   "Pergulatan Iman",
+   "Penganiayaan Agama"
+  ],
+  "genre": "Fiksi Jepang, Sejarah, Sastra klasik, Jepang Periode Edo, Kekristenan, Pergulatan Iman, Penganiayaan Agama",
+  "col": "blue",
+  "coverImg": "books/silence-hening/cover.jpg",
+  "isNew": true,
+  "blurb": "",
+  "lang": "Indonesia",
+  "chapter": "Bab 1",
+  "pub": true,
+  "files": {
+   "azw3": "books/silence-hening/silence-hening---shusaku-endo.azw3",
+   "epub": "books/silence-hening/silence-hening---shusaku-endo.epub",
+   "pdf": "books/silence-hening/silence-hening---shusaku-endo.pdf"
+  },
+  "added": 1796049322331,
+  "buy": "",
+  "fit": "zoom",
+  "series": ""
+ },
+ {
   "id": "funiculi-funicula-kisah-kisah-yang-baru-terungkap",
   "title": "Funiculi Funicula: Kisah-Kisah yang Baru Terungkap",
   "cover": "Funiculi Funicula: Kisah-Kisah yang Baru Terungkap",
