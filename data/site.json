@@ -13,5 +13,6 @@
   "storageBucket": "pustaka-ereader.firebasestorage.app",
   "messagingSenderId": "290747016820"
  },
- "lockDownload": true
+ "lockDownload": true,
+ "xmas": true
 }
