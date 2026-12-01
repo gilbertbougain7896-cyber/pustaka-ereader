@@ -4,5 +4,14 @@
   "title": "Selamat Datang di Web Pustaka Ereader",
   "text": "📚 Informasi dan Disclaimer\n\nMengingat situs web ini menyediakan berbagai buku yang belum berstatus Public Domain, segala bentuk penggunaan, distribusi, maupun risiko yang berkaitan dengan hak cipta menjadi tanggung jawab masing-masing pengguna.\n\nKami mengimbau seluruh pengguna untuk tetap bijak dan memahami ketentuan hak cipta yang berlaku. 🙏",
   "btn": "Mengerti"
- }
+ },
+ "firebase": {
+  "apiKey": "AIzaSyDH46ShfsvSCPMlm1jgB8VHK3AVFq05pI0",
+  "authDomain": "pustaka-ereader.firebaseapp.com",
+  "projectId": "pustaka-ereader",
+  "appId": "1:290747016820:web:98f8610ed3106d8c38d321",
+  "storageBucket": "pustaka-ereader.firebasestorage.app",
+  "messagingSenderId": "290747016820"
+ },
+ "lockDownload": true
 }
