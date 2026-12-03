@@ -14,5 +14,6 @@
   "messagingSenderId": "290747016820"
  },
  "lockDownload": true,
- "xmas": true
+ "xmas": false,
+ "fb": false
 }
