@@ -1,5 +1,72 @@
 [
  {
+  "id": "broken-strings-kepingan-masa-muda-yang-patah",
+  "title": "Broken Strings: Kepingan Masa Muda yang Patah",
+  "cover": "Broken Strings: Kepingan Masa Muda yang Patah",
+  "author": "Aurélie Moeremans",
+  "year": 2026,
+  "pages": 305,
+  "genres": [
+   "Nonfiksi",
+   "Memoar",
+   "Grooming",
+   "Kekerasan Emosional",
+   "Relasi Tidak Sehat",
+   "Batas Pribadi",
+   "Pemulihan"
+  ],
+  "genre": "Nonfiksi, Memoar, Grooming, Kekerasan Emosional, Relasi Tidak Sehat, Batas Pribadi, Pemulihan",
+  "col": "terra",
+  "coverImg": "books/broken-strings-kepingan-masa-muda-yang-patah/cover.jpg",
+  "isNew": true,
+  "blurb": "",
+  "lang": "Indonesia",
+  "chapter": "Bab 1",
+  "pub": true,
+  "files": {
+   "azw3": "books/broken-strings-kepingan-masa-muda-yang-patah/broken-strings_-kepingan-masa-m---aurelie-moeremans.azw3",
+   "epub": "books/broken-strings-kepingan-masa-muda-yang-patah/broken-strings_-kepingan-masa-m---aurelie-moeremans.epub",
+   "pdf": "books/broken-strings-kepingan-masa-muda-yang-patah/broken-strings_-kepingan-masa-m---aurelie-moeremans.pdf"
+  },
+  "added": 1796318898557,
+  "buy": "",
+  "fit": "fill",
+  "series": ""
+ },
+ {
+  "id": "good-vibes-good-life-bagaimana-mencintai-diri-sendiri-dapat-menjadi-kunci-pembuka-kehebatanmu",
+  "title": "Good Vibes, Good Life: Bagaimana Mencintai Diri Sendiri Dapat Menjadi Kunci Pembuka Kehebatanmu",
+  "cover": "Good Vibes, Good Life: Bagaimana Mencintai Diri Sendiri Dapat Menjadi Kunci Pembuka Kehebatanmu",
+  "author": "Vex King",
+  "year": 2023,
+  "pages": 276,
+  "genres": [
+   "Nonfiksi",
+   "Pengembangan Diri",
+   "Motivasi",
+   "Mencintai Diri",
+   "Penerimaan Diri",
+   "Pola Pikir Positif"
+  ],
+  "genre": "Nonfiksi, Pengembangan Diri, Motivasi, Mencintai Diri, Penerimaan Diri, Pola Pikir Positif",
+  "col": "terra",
+  "coverImg": "books/good-vibes-good-life-bagaimana-mencintai-diri-sendiri-dapat-menjadi-kunci-pembuka-kehebatanmu/cover.jpg",
+  "isNew": true,
+  "blurb": "",
+  "lang": "Indonesia",
+  "chapter": "Bab 1",
+  "pub": true,
+  "files": {
+   "azw3": "books/good-vibes-good-life-bagaimana-mencintai-diri-sendiri-dapat-menjadi-kunci-pembuka-kehebatanmu/good-vibes-good-life_-bagaiman---vex-king.azw3",
+   "epub": "books/good-vibes-good-life-bagaimana-mencintai-diri-sendiri-dapat-menjadi-kunci-pembuka-kehebatanmu/good-vibes-good-life_-bagaiman---vex-king.epub",
+   "pdf": "books/good-vibes-good-life-bagaimana-mencintai-diri-sendiri-dapat-menjadi-kunci-pembuka-kehebatanmu/good-vibes-good-life_-bagaiman---vex-king.pdf"
+  },
+  "added": 1796318910378,
+  "buy": "",
+  "fit": "fill",
+  "series": ""
+ },
+ {
   "id": "sebuah-seni-untuk-bersikap-bodo-amat",
   "title": "Sebuah Seni untuk Bersikap Bodo Amat",
   "cover": "Sebuah Seni untuk Bersikap Bodo Amat",
