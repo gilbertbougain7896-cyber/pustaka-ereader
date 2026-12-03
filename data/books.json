@@ -1,5 +1,71 @@
 [
  {
+  "id": "sebuah-seni-untuk-bersikap-bodo-amat",
+  "title": "Sebuah Seni untuk Bersikap Bodo Amat",
+  "cover": "Sebuah Seni untuk Bersikap Bodo Amat",
+  "author": "Mark Manson",
+  "year": 2018,
+  "pages": 246,
+  "genres": [
+   "Nonfiksi",
+   "Pengembangan Diri",
+   "Prioritas Hidup",
+   "Nilai Pribadi",
+   "Penerimaan Diri",
+   "Kegagalan"
+  ],
+  "genre": "Nonfiksi, Pengembangan Diri, Prioritas Hidup, Nilai Pribadi, Penerimaan Diri, Kegagalan",
+  "col": "terra",
+  "coverImg": "books/sebuah-seni-untuk-bersikap-bodo-amat/cover.jpg",
+  "isNew": true,
+  "blurb": "",
+  "lang": "Indonesia",
+  "chapter": "Bab 1",
+  "pub": true,
+  "files": {
+   "azw3": "books/sebuah-seni-untuk-bersikap-bodo-amat/sebuah-seni-untuk-bersikap-bodo---mark-manson.azw3",
+   "epub": "books/sebuah-seni-untuk-bersikap-bodo-amat/sebuah-seni-untuk-bersikap-bodo---mark-manson.epub",
+   "pdf": "books/sebuah-seni-untuk-bersikap-bodo-amat/sebuah-seni-untuk-bersikap-bodo---mark-manson.pdf"
+  },
+  "added": 1796317328388,
+  "buy": "",
+  "fit": "fill",
+  "series": ""
+ },
+ {
+  "id": "pulang-2",
+  "title": "Pulang",
+  "cover": "Pulang",
+  "author": "Tere Liye",
+  "year": 2015,
+  "pages": 400,
+  "genres": [
+   "Fiksi Indonesia",
+   "Aksi",
+   "Petualangan",
+   "Drama Keluarga",
+   "Dunia Bawah",
+   "Pencarian Identitas"
+  ],
+  "genre": "Fiksi Indonesia, Aksi, Petualangan, Drama Keluarga, Dunia Bawah, Pencarian Identitas",
+  "col": "honey",
+  "coverImg": "books/pulang-2/cover.jpg",
+  "isNew": true,
+  "blurb": "",
+  "lang": "Indonesia",
+  "chapter": "Bab 1",
+  "pub": true,
+  "files": {
+   "azw3": "books/pulang-2/pulang---tere-liye.azw3",
+   "epub": "books/pulang-2/pulang---tere-liye.epub",
+   "pdf": "books/pulang-2/pulang---tere-liye.pdf"
+  },
+  "added": 1796317338549,
+  "buy": "",
+  "fit": "fill",
+  "series": "Pulang–Pergi"
+ },
+ {
   "id": "dompet-ayah-sepatu-ibu",
   "title": "Dompet Ayah Sepatu Ibu",
   "cover": "Dompet Ayah Sepatu Ibu",
