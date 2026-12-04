@@ -1,5 +1,39 @@
 [
  {
+  "id": "sang-alkemis",
+  "title": "Sang Alkemis",
+  "cover": "Sang Alkemis",
+  "author": "Paulo Coelho",
+  "year": 2025,
+  "pages": 224,
+  "genres": [
+   "Fiksi Brasil",
+   "Sastra klasik",
+   "Fiksi Filosofis",
+   "Petualangan",
+   "Alegori",
+   "Spiritualitas",
+   "Pencarian Jati Diri"
+  ],
+  "genre": "Fiksi Brasil, Sastra klasik, Fiksi Filosofis, Petualangan, Alegori, Spiritualitas, Pencarian Jati Diri",
+  "col": "terra",
+  "coverImg": "books/sang-alkemis/cover.jpg",
+  "isNew": true,
+  "blurb": "",
+  "lang": "Indonesia",
+  "chapter": "Bab 1",
+  "pub": true,
+  "files": {
+   "pdf": "books/sang-alkemis/sang-alkemis---paulo-coelho.pdf",
+   "azw3": "books/sang-alkemis/sang-alkemis---paulo-coelho.azw3",
+   "epub": "books/sang-alkemis/sang-alkemis---paulo-coelho.epub"
+  },
+  "added": 1796404331281,
+  "buy": "",
+  "fit": "fill",
+  "series": ""
+ },
+ {
   "id": "absolute-justice",
   "title": "Absolute Justice",
   "cover": "Absolute Justice",
