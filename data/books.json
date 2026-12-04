@@ -1,5 +1,38 @@
 [
  {
+  "id": "absolute-justice",
+  "title": "Absolute Justice",
+  "cover": "Absolute Justice",
+  "author": "Akiyoshi Rikako",
+  "year": 2021,
+  "pages": 268,
+  "genres": [
+   "Fiksi Jepang",
+   "Thriller",
+   "Misteri",
+   "Persahabatan",
+   "Keadilan",
+   "Dilema Moral"
+  ],
+  "genre": "Fiksi Jepang, Thriller, Misteri, Persahabatan, Keadilan, Dilema Moral",
+  "col": "blue",
+  "coverImg": "books/absolute-justice/cover.jpg",
+  "isNew": true,
+  "blurb": "",
+  "lang": "Indonesia",
+  "chapter": "Bab 1",
+  "pub": true,
+  "files": {
+   "azw3": "books/absolute-justice/absolute-justice---akiyoshi-rikako.azw3",
+   "epub": "books/absolute-justice/absolute-justice---akiyoshi-rikako.epub",
+   "pdf": "books/absolute-justice/absolute-justice---akiyoshi-rikako.pdf"
+  },
+  "added": 1796402977101,
+  "buy": "",
+  "fit": "fill",
+  "series": ""
+ },
+ {
   "id": "broken-strings-kepingan-masa-muda-yang-patah",
   "title": "Broken Strings: Kepingan Masa Muda yang Patah",
   "cover": "Broken Strings: Kepingan Masa Muda yang Patah",
